@@ -1,0 +1,6 @@
+[Unit]
+Description=Sync Cloudflare IP ranges into ddguard whitelist
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/cloudflare_sync.sh

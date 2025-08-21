@@ -1,0 +1,15 @@
+[Unit]
+Description=DDOS Guardian
+After=network-online.target nftables.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/sbin/ddos-guardian.sh start
+ExecStop=/usr/local/sbin/ddos-guardian.sh stop
+Restart=always
+RestartSec=2
+User=root
+
+[Install]
+WantedBy=multi-user.target

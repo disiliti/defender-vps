@@ -1,0 +1,9 @@
+[Unit]
+Description=Daily Cloudflare IP sync
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+
+[Install]
+WantedBy=timers.target
